@@ -1,0 +1,161 @@
+{
+  "fine_tuned": {
+    "accuracy": 0.5483870967741935,
+    "report": {
+      "analysis": {
+        "precision": 0.5714285714285714,
+        "recall": 0.6153846153846154,
+        "f1-score": 0.5925925925925926,
+        "support": 13.0
+      },
+      "hot_take": {
+        "precision": 0.5294117647058824,
+        "recall": 0.75,
+        "f1-score": 0.6206896551724138,
+        "support": 12.0
+      },
+      "appreciation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 6.0
+      },
+      "accuracy": 0.5483870967741935,
+      "macro avg": {
+        "precision": 0.3669467787114846,
+        "recall": 0.4551282051282051,
+        "f1-score": 0.40442741592166875,
+        "support": 31.0
+      },
+      "weighted avg": {
+        "precision": 0.4445649227432909,
+        "recall": 0.5483870967741935,
+        "f1-score": 0.48877353437976356,
+        "support": 31.0
+      }
+    },
+    "wrong_predictions": [
+      {
+        "text": "Does anyone else find themselves outgrowing the whole having a bias element of Kpop?\nDiscussion\nI've been a K-pop multi since around 2015\u20132016 when TWICE, Red Velvet, and BLACKPINK were all getting st",
+        "true_label": "analysis",
+        "predicted_label": "hot_take",
+        "confidence": 0.39064931869506836
+      },
+      {
+        "text": "Ddi Ro Ri should have been released during the fall season or around Halloween\nMusic Videos + Concepts\nMeovv has a lot of potential if they market themselves at the right time. This song would have pe",
+        "true_label": "analysis",
+        "predicted_label": "hot_take",
+        "confidence": 0.40610358119010925
+      },
+      {
+        "text": "Loving the Aespa comeback and live vocals!!\nAppreciation\nI\u2019m currently absolutely loving the new Aespa comeback. Also they\u2019ve been singing live on music shows recently and they sound amazing (as expec",
+        "true_label": "appreciation",
+        "predicted_label": "hot_take",
+        "confidence": 0.3972106873989105
+      },
+      {
+        "text": "thoughts on \"Do your dance\" by riize?? (LYRICIST - Haru Lee)\nDiscussion\nThis is my first time hearing a riize song and I actually... like it?? (surprised that so many people dislike it)\n\nI was only in",
+        "true_label": "appreciation",
+        "predicted_label": "hot_take",
+        "confidence": 0.39519837498664856
+      },
+      {
+        "text": "How did Jhope improve his near perfect dancing? Random gushing for dancing in \"Killin' it Girl\" by J-Hope\nAppreciation\nOk, I am a huge BTS fan, but not as devoted as my more die hard Army. I have not ",
+        "true_label": "appreciation",
+        "predicted_label": "analysis",
+        "confidence": 0.393063485622406
+      },
+      {
+        "text": "My respect for Somi has gone through the roof, and the IOI comeback was magic...\nObservation\nShe seemed like a cool person during the Produce 101 era. She was maknae on top, self assured without being",
+        "true_label": "analysis",
+        "predicted_label": "hot_take",
+        "confidence": 0.3830000162124634
+      },
+      {
+        "text": "WHO OWNS 5TH GEN OF K-POP? WARNING: \u26a0\ufe0f NO HATE!\nGeneral\nHey Everyone!\n\n5th gen..The latest generation of Kpop\u2728\n\nFull of all rounders rookie group, from babymonster to Cortis, ALL HITS\ud83d\udd25\n\nThe main debat",
+        "true_label": "hot_take",
+        "predicted_label": "analysis",
+        "confidence": 0.4014412760734558
+      },
+      {
+        "text": "Why do companies still keeping working with Dr Luke.\nDiscussion\nTW: SA\n\nFor those who don\u2019t know, Dr Luke is a famous American producer that was accused of drugging and sexually assault Kesha as well ",
+        "true_label": "analysis",
+        "predicted_label": "hot_take",
+        "confidence": 0.3844555616378784
+      },
+      {
+        "text": "Sorry to budge in, but where did UNIS go?\nDiscussion\nThis was like in a random day and then i remembered this girl group, now i actually knew them from the survival show, voted, watched all the episod",
+        "true_label": "hot_take",
+        "predicted_label": "analysis",
+        "confidence": 0.3987528681755066
+      },
+      {
+        "text": "There will never be another song in Kpop like NCT 127\u2019s Sticker\nBoy Groups\nNot sure if this has been mentioned a bunch of times but I was thinking about it today as I was randomly listening and wanted",
+        "true_label": "analysis",
+        "predicted_label": "hot_take",
+        "confidence": 0.38490375876426697
+      },
+      {
+        "text": "4 Flowers is so good, I'm not even mad it's the only new MAMAMOO song we're getting after 3 years and 8 months!\nAppreciation\nThe song:\n\nOver 3 minutes with a BRIDGE. Personal, meaningful lyrics result",
+        "true_label": "appreciation",
+        "predicted_label": "hot_take",
+        "confidence": 0.3872644901275635
+      },
+      {
+        "text": "I genuinely think Day6 is the most consistent group in kpop right now. Every single they drop is a hit and their live performances are unmatched. The fact that they are still growing after all these y",
+        "true_label": "appreciation",
+        "predicted_label": "analysis",
+        "confidence": 0.37451452016830444
+      },
+      {
+        "text": "I got so used to seeing Cha Eunwoo in K-dramas that I literally forgot he was in a band\nThought\nthat's it, mostly. i don't really have a lot to say about it except that i rewatched ASTRO's Replay cove",
+        "true_label": "appreciation",
+        "predicted_label": "analysis",
+        "confidence": 0.38090378046035767
+      },
+      {
+        "text": "I've never met a male Kpop fan in real life who listens to boy groups except for BigBang. All male fans I've met mainly listen to girl groups.\nThought\nWhen I was in school, the male Kpop fans I knew o",
+        "true_label": "hot_take",
+        "predicted_label": "analysis",
+        "confidence": 0.4000050723552704
+      }
+    ]
+  },
+  "baseline": {
+    "accuracy": 0.4838709677419355,
+    "report": {
+      "analysis": {
+        "precision": 0.5833333333333334,
+        "recall": 0.5384615384615384,
+        "f1-score": 0.56,
+        "support": 13.0
+      },
+      "hot_take": {
+        "precision": 0.5714285714285714,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.42105263157894735,
+        "support": 12.0
+      },
+      "appreciation": {
+        "precision": 0.3333333333333333,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.4444444444444444,
+        "support": 6.0
+      },
+      "accuracy": 0.4838709677419355,
+      "macro avg": {
+        "precision": 0.496031746031746,
+        "recall": 0.5128205128205128,
+        "f1-score": 0.4751656920077973,
+        "support": 31.0
+      },
+      "weighted avg": {
+        "precision": 0.5303379416282642,
+        "recall": 0.4838709677419355,
+        "f1-score": 0.48384833050367854,
+        "support": 31.0
+      }
+    },
+    "unparseable": 0
+  }
+}
